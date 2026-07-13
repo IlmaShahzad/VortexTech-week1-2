@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — Ilma Shahzad</title>
+  <link rel="stylesheet" href="../style.css"/>
+  <link rel="stylesheet" href="contact.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body class="page-contact">
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursor-trail"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo"><span class="logo-i">I</span>lma<span class="logo-dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="../index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="skills.html" class="nav-link">Skills</a></li>
+        <li><a href="experience.html" class="nav-link">Experience</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle"><span class="theme-icon">🌙</span></button>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="../index.html">Home</a><a href="about.html">About</a>
+      <a href="skills.html">Skills</a><a href="experience.html">Experience</a>
+      <a href="projects.html">Projects</a><a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="page-header-content container">
+      <div class="page-breadcrumb">🏠 Home / Contact</div>
+      <h1>Let's Connect</h1>
+      <p>Have an idea? Let's build something amazing together.</p>
+    </div>
+  </div>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="contact-layout">
+
+          <!-- LEFT: Info + Cards -->
+          <div class="contact-left">
+            <div class="section-label">Get In Touch</div>
+            <h2 class="section-title">Say <span>Hello!</span></h2>
+            <p class="contact-intro-text">
+              Whether you have a project idea, a collaboration opportunity, or just
+              want to chat about tech and design — my inbox is always open!
+            </p>
+
+            <div class="contact-channels">
+              <a href="mailto:ilmashahzad98@gmail.com" class="channel-card reveal delay-1">
+                <div class="cc-icon-wrap" style="background: linear-gradient(135deg, #7c3aed, #a855f7)">
+                  <span>✉️</span>
+                </div>
+                <div class="cc-info">
+                  <span class="cc-label">Email Me</span>
+                  <span class="cc-value">ilmashahzad98@gmail.com</span>
+                </div>
+                <span class="cc-arrow">→</span>
+              </a>
+
+              <a href="tel:+9203165166704" class="channel-card reveal delay-2">
+                <div class="cc-icon-wrap" style="background: linear-gradient(135deg, #10b981, #059669)">
+                  <span>📞</span>
+                </div>
+                <div class="cc-info">
+                  <span class="cc-label">Call Me</span>
+                  <span class="cc-value">03165166704</span>
+                </div>
+                <span class="cc-arrow">→</span>
+              </a>
+
+              <a href="https://linkedin.com/in/ilma-shahzad-492518372/" target="_blank" rel="noopener" class="channel-card reveal delay-3">
+                <div class="cc-icon-wrap" style="background: linear-gradient(135deg, #0ea5e9, #0284c7)">
+                  <span>💼</span>
+                </div>
+                <div class="cc-info">
+                  <span class="cc-label">LinkedIn</span>
+                  <span class="cc-value">ilma-shahzad-492518372</span>
+                </div>
+                <span class="cc-arrow">→</span>
+              </a>
+
+              <div class="channel-card reveal delay-4 no-link">
+                <div class="cc-icon-wrap" style="background: linear-gradient(135deg, #f59e0b, #ef4444)">
+                  <span>📍</span>
+                </div>
+                <div class="cc-info">
+                  <span class="cc-label">Location</span>
+                  <span class="cc-value">Islamabad, Pakistan 🇵🇰</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="availability-badge reveal delay-5">
+              <span class="avail-dot"></span>
+              <strong>Available for freelance work &amp; internships</strong>
+            </div>
+          </div>
+
+          <!-- RIGHT: Form -->
+          <div class="contact-right reveal-right">
+            <div class="contact-form-wrap">
+              <div class="form-glow"></div>
+              <h3>Send a Message</h3>
+              <p class="form-subtext">I'll get back to you within 24 hours!</p>
+
+              <form id="contact-form" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Jane Doe" autocomplete="name"/>
+                    <p class="error-msg" id="name-error" role="alert"></p>
+                  </div>
+                  <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="jane@example.com" autocomplete="email"/>
+                    <p class="error-msg" id="email-error" role="alert"></p>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="subject">Subject</label>
+                  <input type="text" id="subject" name="subject" placeholder="What's this about?"/>
+                </div>
+                <div class="form-group">
+                  <label for="message">Message</label>
+                  <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or idea..."></textarea>
+                  <p class="error-msg" id="message-error" role="alert"></p>
+                </div>
+                <button type="submit" class="btn btn-glow btn-submit-full">
+                  <span>🚀 Send Message</span>
+                </button>
+                <p class="success-msg" id="success-msg" role="status"></p>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-logo">Ilma<span>.</span></p>
+      <p class="footer-tagline">Front-End Developer · Graphic Designer · IIUI, Islamabad</p>
+      <div class="footer-links">
+        <a href="mailto:ilmashahzad98@gmail.com">Email</a>
+        <a href="https://linkedin.com/in/ilma-shahzad-492518372/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="footer-copy">© 2026 Ilma Shahzad · Made with 💜 in Islamabad</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

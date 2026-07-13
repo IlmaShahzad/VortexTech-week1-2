@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects — Ilma Shahzad</title>
+  <link rel="stylesheet" href="../style.css"/>
+  <link rel="stylesheet" href="projects.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body class="page-projects">
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursor-trail"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo"><span class="logo-i">I</span>lma<span class="logo-dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="../index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="skills.html" class="nav-link">Skills</a></li>
+        <li><a href="experience.html" class="nav-link">Experience</a></li>
+        <li><a href="projects.html" class="nav-link active">Projects</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle"><span class="theme-icon">🌙</span></button>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="../index.html">Home</a><a href="about.html">About</a>
+      <a href="skills.html">Skills</a><a href="experience.html">Experience</a>
+      <a href="projects.html">Projects</a><a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="page-header-content container">
+      <div class="page-breadcrumb">🏠 Home / Projects</div>
+      <h1>My Projects</h1>
+      <p>Real-world builds — from blockchain to games to robotics</p>
+    </div>
+  </div>
+
+  <main>
+    <section class="section">
+      <div class="container">
+
+        <!-- FILTER TABS -->
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="web">Web Dev</button>
+          <button class="filter-btn" data-filter="java">Java / Desktop</button>
+          <button class="filter-btn" data-filter="hardware">Hardware / IoT</button>
+          <button class="filter-btn" data-filter="blockchain">Blockchain</button>
+        </div>
+
+        <!-- PROJECTS GRID -->
+        <div class="projects-mosaic" id="projects-grid">
+
+          <!-- FEATURED: SafeRoute -->
+          <article class="proj-card proj-featured" data-category="web" data-aos>
+            <div class="proj-visual" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 40%, #0369a1 80%, #06b6d4 100%)">
+              <div class="proj-visual-icon">🛡️</div>
+              <div class="proj-visual-glow" style="background: radial-gradient(circle, rgba(6,182,212,.4), transparent 70%)"></div>
+              <div class="proj-featured-badge">⭐ Featured</div>
+            </div>
+            <div class="proj-content">
+              <div class="proj-header">
+                <div>
+                  <span class="proj-category-badge" style="background:#cffafe;color:#0e7490">Web · Safety</span>
+                  <h3>SafeRoute</h3>
+                  <p class="proj-tagline">Smart Safe Navigation System</p>
+                </div>
+              </div>
+              <p class="proj-desc">
+                A web application designed to help users find and navigate the safest routes to their destination.
+                SafeRoute analyzes real-time data to identify potentially unsafe areas and suggests the best alternative
+                paths — particularly useful for women, late-night travelers, and vulnerable groups.
+                Built with a responsive front-end and real-time alert visualization.
+              </p>
+              <div class="proj-tags">
+                <span class="tag tag-cyan">React.js</span>
+                <span class="tag tag-blue">Maps API</span>
+                <span class="tag tag-green">Real-time Data</span>
+                <span class="tag tag-purple">Safety Tech</span>
+                <span class="tag tag-orange">Responsive</span>
+              </div>
+              <div class="proj-footer">
+                <div class="proj-dots">
+                  <span class="pd pd-cyan"></span>
+                  <span class="pd pd-blue"></span>
+                  <span class="pd pd-green"></span>
+                </div>
+                <a href="#" class="btn btn-glow proj-btn">View Project →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ProofChain -->
+          <article class="proj-card" data-category="blockchain" data-aos>
+            <div class="proj-visual" style="background: linear-gradient(135deg, #1e0050 0%, #4c1d95 60%, #7c3aed 100%)">
+              <div class="proj-visual-icon">🔗</div>
+              <div class="proj-visual-glow" style="background: radial-gradient(circle, rgba(124,58,237,.5), transparent 70%)"></div>
+            </div>
+            <div class="proj-content">
+              <div class="proj-header">
+                <span class="proj-category-badge" style="background:#ede9fe;color:#5b21b6">Blockchain</span>
+                <h3>ProofChain</h3>
+                <p class="proj-tagline">Fake News Verification System</p>
+              </div>
+              <p class="proj-desc">Blockchain-based platform for verifying news authenticity and preventing content tampering. Uses decentralized hashing to create immutable records of verified news.</p>
+              <div class="proj-tags">
+                <span class="tag tag-purple">Blockchain</span>
+                <span class="tag tag-blue">Web3</span>
+                <span class="tag tag-red">Security</span>
+              </div>
+              <div class="proj-footer">
+                <div class="proj-dots">
+                  <span class="pd pd-purple"></span>
+                  <span class="pd pd-blue"></span>
+                </div>
+                <a href="#" class="btn btn-ghost proj-btn-sm">View →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Fake News Detector Java -->
+          <article class="proj-card" data-category="java" data-aos>
+            <div class="proj-visual" style="background: linear-gradient(135deg, #431407 0%, #c2410c 60%, #f59e0b 100%)">
+              <div class="proj-visual-icon">☕</div>
+              <div class="proj-visual-glow" style="background: radial-gradient(circle, rgba(245,158,11,.5), transparent 70%)"></div>
+            </div>
+            <div class="proj-content">
+              <div class="proj-header">
+                <span class="proj-category-badge" style="background:#ffedd5;color:#c2410c">Java Desktop</span>
+                <h3>Fake News Detector</h3>
+                <p class="proj-tagline">Java Desktop Application</p>
+              </div>
+              <p class="proj-desc">Desktop application using Java Swing, Window Builder, MySQL, XAMPP, and PHPMyAdmin. Features a clean GUI for searching and verifying news authenticity.</p>
+              <div class="proj-tags">
+                <span class="tag tag-orange">Java Swing</span>
+                <span class="tag tag-green">MySQL</span>
+                <span class="tag tag-gray">XAMPP</span>
+              </div>
+              <div class="proj-footer">
+                <div class="proj-dots">
+                  <span class="pd pd-orange"></span>
+                  <span class="pd pd-green"></span>
+                </div>
+                <a href="#" class="btn btn-ghost proj-btn-sm">View →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- LudoClash -->
+          <article class="proj-card" data-category="web" data-aos>
+            <div class="proj-visual" style="background: linear-gradient(135deg, #083344 0%, #0e7490 60%, #06b6d4 100%)">
+              <div class="proj-visual-icon">🎲</div>
+              <div class="proj-visual-glow" style="background: radial-gradient(circle, rgba(6,182,212,.5), transparent 70%)"></div>
+            </div>
+            <div class="proj-content">
+              <div class="proj-header">
+                <span class="proj-category-badge" style="background:#cffafe;color:#0e7490">React · Game</span>
+                <h3>LudoClash</h3>
+                <p class="proj-tagline">Multiplayer Ludo Game</p>
+              </div>
+              <p class="proj-desc">Built the front-end of an interactive multiplayer Ludo game using React.js. Features real-time multiplayer mechanics, dice rolling animations, and smooth UI transitions.</p>
+              <div class="proj-tags">
+                <span class="tag tag-cyan">React.js</span>
+                <span class="tag tag-blue">Game Dev</span>
+                <span class="tag tag-purple">Multiplayer</span>
+              </div>
+              <div class="proj-footer">
+                <div class="proj-dots">
+                  <span class="pd pd-cyan"></span>
+                  <span class="pd pd-blue"></span>
+                </div>
+                <a href="#" class="btn btn-ghost proj-btn-sm">View →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- DID Robotic Car -->
+          <article class="proj-card" data-category="hardware" data-aos>
+            <div class="proj-visual" style="background: linear-gradient(135deg, #052e16 0%, #065f46 60%, #10b981 100%)">
+              <div class="proj-visual-icon">🤖</div>
+              <div class="proj-visual-glow" style="background: radial-gradient(circle, rgba(16,185,129,.5), transparent 70%)"></div>
+            </div>
+            <div class="proj-content">
+              <div class="proj-header">
+                <span class="proj-category-badge" style="background:#d1fae5;color:#065f46">IoT · Hardware</span>
+                <h3>DID Robotic Car</h3>
+                <p class="proj-tagline">Arduino-Based Hardware Project</p>
+              </div>
+              <p class="proj-desc">Arduino-based robotic car with obstacle avoidance, Bluetooth control, and hand gesture recognition. Bridges hardware engineering with software intelligence.</p>
+              <div class="proj-tags">
+                <span class="tag tag-green">Arduino</span>
+                <span class="tag tag-cyan">IoT</span>
+                <span class="tag tag-blue">Bluetooth</span>
+              </div>
+              <div class="proj-footer">
+                <div class="proj-dots">
+                  <span class="pd pd-green"></span>
+                  <span class="pd pd-cyan"></span>
+                </div>
+                <a href="#" class="btn btn-ghost proj-btn-sm">View →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- E-Commerce Jewelry -->
+          <article class="proj-card" data-category="web" data-aos>
+            <div class="proj-visual" style="background: linear-gradient(135deg, #500724 0%, #9d174d 60%, #ec4899 100%)">
+              <div class="proj-visual-icon">💎</div>
+              <div class="proj-visual-glow" style="background: radial-gradient(circle, rgba(236,72,153,.5), transparent 70%)"></div>
+            </div>
+            <div class="proj-content">
+              <div class="proj-header">
+                <span class="proj-category-badge" style="background:#fce7f3;color:#9d174d">Web · E-Commerce</span>
+                <h3>E-Commerce Jewelry</h3>
+                <p class="proj-tagline">Responsive Shopping Website</p>
+              </div>
+              <p class="proj-desc">Designed and developed a responsive jewelry shopping website with a modern, elegant user interface. Features product galleries, cart UI, and a smooth shopping experience.</p>
+              <div class="proj-tags">
+                <span class="tag tag-pink">HTML/CSS</span>
+                <span class="tag tag-yellow">JavaScript</span>
+                <span class="tag tag-purple">UI Design</span>
+              </div>
+              <div class="proj-footer">
+                <div class="proj-dots">
+                  <span class="pd pd-pink"></span>
+                  <span class="pd pd-purple"></span>
+                </div>
+                <a href="#" class="btn btn-ghost proj-btn-sm">View →</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-logo">Ilma<span>.</span></p>
+      <p class="footer-tagline">Front-End Developer · Graphic Designer · IIUI, Islamabad</p>
+      <div class="footer-links">
+        <a href="mailto:ilmashahzad98@gmail.com">Email</a>
+        <a href="https://linkedin.com/in/ilma-shahzad-492518372/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="footer-copy">© 2026 Ilma Shahzad</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+  <script>
+    // Filter logic
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.proj-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        cards.forEach(card => {
+          const match = filter === 'all' || card.dataset.category === filter;
+          card.style.opacity = match ? '1' : '0.3';
+          card.style.transform = match ? '' : 'scale(0.95)';
+          card.style.pointerEvents = match ? 'auto' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+/* ===== PROJECTS PAGE ===== */
+
+/* Filter Bar */
+.filter-bar {
+  display: flex; gap: .6rem; flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+.filter-btn {
+  padding: .5rem 1.3rem; border-radius: 999px;
+  border: 2px solid var(--border); background: var(--surface);
+  color: var(--muted); font-family: inherit; font-size: .82rem;
+  font-weight: 600; cursor: pointer;
+  transition: all var(--dur);
+}
+.filter-btn:hover { border-color: var(--indigo); color: var(--indigo); }
+.filter-btn.active {
+  background: var(--grad); color: #fff; border-color: transparent;
+  box-shadow: 0 4px 16px rgba(124,58,237,.35);
+}
+
+/* Projects Grid */
+.projects-mosaic {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: auto;
+  gap: 1.75rem;
+}
+
+/* Featured card takes 2 columns */
+.proj-featured {
+  grid-column: span 2;
+  flex-direction: row !important;
+}
+.proj-featured .proj-visual { width: 240px; flex-shrink: 0; }
+.proj-featured .proj-visual-icon { font-size: 4rem; }
+
+/* Project Card */
+.proj-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  display: flex; flex-direction: column;
+  box-shadow: var(--sh1);
+  transition: transform .4s var(--ease), box-shadow .4s, opacity .3s;
+  position: relative;
+}
+.proj-card:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: var(--sh3);
+}
+
+/* 3D tilt on hover (added by JS) */
+.proj-card.tilting {
+  transition: transform .1s ease;
+}
+
+.proj-visual {
+  height: 160px;
+  display: flex; align-items: center; justify-content: center;
+  position: relative; overflow: hidden;
+}
+.proj-visual-icon { font-size: 3rem; position: relative; z-index: 1; filter: drop-shadow(0 4px 8px rgba(0,0,0,.3)); }
+.proj-visual-glow {
+  position: absolute; inset: 0; z-index: 0;
+  animation: glow-pulse 3s ease-in-out infinite;
+}
+@keyframes glow-pulse { 0%,100%{opacity:.5;} 50%{opacity:1;} }
+
+.proj-featured-badge {
+  position: absolute; top: .75rem; right: .75rem; z-index: 2;
+  background: rgba(255,255,255,.2); backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,.35);
+  color: #fff; font-size: .72rem; font-weight: 700;
+  padding: .25rem .75rem; border-radius: 999px;
+}
+
+.proj-content { padding: 1.5rem; flex: 1; display: flex; flex-direction: column; gap: .75rem; }
+
+.proj-header { display: flex; flex-direction: column; gap: .3rem; }
+.proj-category-badge {
+  display: inline-block; border-radius: 999px;
+  padding: .2rem .75rem; font-size: .7rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .06em;
+  width: fit-content;
+}
+.proj-content h3 { font-size: 1.1rem; font-weight: 700; }
+.proj-tagline { font-size: .8rem; color: var(--indigo); font-weight: 600; }
+.proj-desc { font-size: .845rem; color: var(--text2); line-height: 1.7; flex: 1; }
+.proj-tags { display: flex; flex-wrap: wrap; gap: .4rem; }
+
+.proj-footer {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-top: auto; padding-top: .5rem;
+}
+.proj-dots { display: flex; gap: .4rem; }
+.pd { width: 10px; height: 10px; border-radius: 50%; }
+.pd-purple { background: #7c3aed; }
+.pd-blue   { background: #3b82f6; }
+.pd-cyan   { background: #06b6d4; }
+.pd-green  { background: #10b981; }
+.pd-orange { background: #f59e0b; }
+.pd-pink   { background: #ec4899; }
+
+.proj-btn    { padding: .55rem 1.3rem; font-size: .82rem; }
+.proj-btn-sm {
+  padding: .4rem 1rem; font-size: .78rem;
+  border: 1.5px solid var(--border); color: var(--indigo);
+  border-radius: 999px; font-weight: 600;
+  transition: all var(--dur);
+}
+.proj-btn-sm:hover { background: var(--indigo); color: #fff; border-color: var(--indigo); }
+
+@media (max-width: 900px) {
+  .projects-mosaic { grid-template-columns: 1fr 1fr; }
+  .proj-featured { grid-column: span 2; flex-direction: column !important; }
+  .proj-featured .proj-visual { width: 100%; height: 180px; }
+}
+@media (max-width: 600px) {
+  .projects-mosaic { grid-template-columns: 1fr; }
+  .proj-featured { grid-column: span 1; }
+}

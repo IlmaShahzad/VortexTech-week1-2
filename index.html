@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ilma Shahzad — Creative Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="pages/home.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body class="page-home">
+
+  <!-- ===== CURSOR ===== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursor-trail"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-i">I</span>lma<span class="logo-dot">.</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link active" data-page="home">Home</a></li>
+        <li><a href="pages/about.html" class="nav-link" data-page="about">About</a></li>
+        <li><a href="pages/skills.html" class="nav-link" data-page="skills">Skills</a></li>
+        <li><a href="pages/experience.html" class="nav-link" data-page="experience">Experience</a></li>
+        <li><a href="pages/projects.html" class="nav-link" data-page="projects">Projects</a></li>
+        <li><a href="pages/contact.html" class="nav-link" data-page="contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle dark mode">
+          <span class="theme-icon">🌙</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="pages/about.html">About</a>
+      <a href="pages/skills.html">Skills</a>
+      <a href="pages/experience.html">Experience</a>
+      <a href="pages/projects.html">Projects</a>
+      <a href="pages/contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <main>
+    <section class="hero">
+      <canvas id="particle-canvas"></canvas>
+
+      <div class="hero-left">
+        <div class="hero-greeting">
+          <span class="wave">👋</span>
+          <span class="greeting-text">Hello, I'm</span>
+        </div>
+        <h1 class="hero-name">
+          <span class="name-line">Ilma Shahzad</span>
+        </h1>
+        <p class="hero-title">Software Engineer</p>
+        <div class="typewriter-wrap">
+          <span class="typewriter-static">Specializing in </span>
+          <span class="typewriter" id="typewriter"></span>
+          <span class="cursor-blink">|</span>
+        </div>
+        <p class="hero-bio">
+          Crafting clean, user-focused digital products at the intersection of
+          <em>engineering</em> and <em>design</em>. Based in Islamabad, Pakistan 🇵🇰
+        </p>
+        <div class="hero-cta">
+          <a href="pages/projects.html" class="btn-primary-hero">
+            View My Work
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="pages/contact.html" class="btn-secondary-hero">Let's Talk</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hstat"><span class="hstat-n">3+</span><span class="hstat-l">Years Exp.</span></div>
+          <div class="hstat"><span class="hstat-n">6+</span><span class="hstat-l">Projects</span></div>
+          <div class="hstat"><span class="hstat-n">2</span><span class="hstat-l">Internships</span></div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="avatar-scene">
+          <div class="avatar-glow"></div>
+          <div class="avatar-outer-ring">
+            <div class="orbit orbit-1">
+              <div class="orbit-dot dot-react">⚛</div>
+            </div>
+            <div class="orbit orbit-2">
+              <div class="orbit-dot dot-java">☕</div>
+            </div>
+            <div class="orbit orbit-3">
+              <div class="orbit-dot dot-design">🎨</div>
+            </div>
+            <div class="avatar-circle">
+              <div class="avatar-letters">IS</div>
+            </div>
+          </div>
+          <div class="floating-card fc-1">
+            <span>🏆</span> Open to Work
+          </div>
+          <div class="floating-card fc-2">
+            <span>📍</span> Islamabad, PK
+          </div>
+          <div class="floating-card fc-3">
+            <span>💼</span> MERN Stack
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+        <span>Scroll Down</span>
+      </div>
+    </section>
+
+    <!-- ===== QUICK PREVIEW STRIPS ===== -->
+    <section class="marquee-section">
+      <div class="marquee-track">
+        <div class="marquee-inner">
+          <span>React.js</span><span>•</span>
+          <span>MERN Stack</span><span>•</span>
+          <span>Java</span><span>•</span>
+          <span>JavaScript</span><span>•</span>
+          <span>CSS3</span><span>•</span>
+          <span>Blockchain</span><span>•</span>
+          <span>Arduino</span><span>•</span>
+          <span>MySQL</span><span>•</span>
+          <span>UI/UX Design</span><span>•</span>
+          <span>Adobe Photoshop</span><span>•</span>
+          <span>React.js</span><span>•</span>
+          <span>MERN Stack</span><span>•</span>
+          <span>Java</span><span>•</span>
+          <span>JavaScript</span><span>•</span>
+          <span>CSS3</span><span>•</span>
+          <span>Blockchain</span><span>•</span>
+          <span>Arduino</span><span>•</span>
+          <span>MySQL</span><span>•</span>
+          <span>UI/UX Design</span><span>•</span>
+          <span>Adobe Photoshop</span><span>•</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HOME PAGE FEATURE CARDS ===== -->
+    <section class="features-section">
+      <div class="container">
+        <div class="features-header">
+          <div class="section-label">Explore</div>
+          <h2 class="section-title">What Would You Like to <span>Explore?</span></h2>
+        </div>
+        <div class="features-grid">
+          <a href="pages/about.html" class="feat-card feat-about">
+            <div class="feat-icon">👩‍💻</div>
+            <h3>About Me</h3>
+            <p>Software Engineering student blending tech & design creativity.</p>
+            <span class="feat-arrow">→</span>
+          </a>
+          <a href="pages/skills.html" class="feat-card feat-skills">
+            <div class="feat-icon">⚡</div>
+            <h3>Skills</h3>
+            <p>React, MERN, Java, Blockchain, IoT, Graphic Design & more.</p>
+            <span class="feat-arrow">→</span>
+          </a>
+          <a href="pages/projects.html" class="feat-card feat-projects">
+            <div class="feat-icon">🚀</div>
+            <h3>Projects</h3>
+            <p>6 real-world projects from blockchain to multiplayer games.</p>
+            <span class="feat-arrow">→</span>
+          </a>
+          <a href="pages/contact.html" class="feat-card feat-contact">
+            <div class="feat-icon">✉️</div>
+            <h3>Contact</h3>
+            <p>Let's build something amazing together.</p>
+            <span class="feat-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-logo">Ilma<span>.</span></p>
+      <p class="footer-tagline">Front-End Developer · Graphic Designer · IIUI, Islamabad</p>
+      <div class="footer-links">
+        <a href="mailto:ilmashahzad98@gmail.com">Email</a>
+        <a href="https://linkedin.com/in/ilma-shahzad-492518372/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="tel:+9203165166704">Phone</a>
+      </div>
+      <p class="footer-copy">© 2026 Ilma Shahzad · Made with 💜 in Islamabad</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="pages/home.js"></script>
+</body>
+</html>
